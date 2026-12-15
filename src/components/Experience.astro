@@ -1,0 +1,62 @@
+---
+const experiences = [
+  {
+    role: "Software Developer Intern — Web Application",
+    place: "PT Kereta Api Indonesia (KAI)",
+    period: "Dec 2026 — Mar 2027",
+    description:
+      "Analyzed requirements and developed a QR-code based patrol-monitoring web application for train operations, covering admin panel and field-officer (conductor, security, technician) workflows, with MySQL/MariaDB database design and integration.",
+  },
+  {
+    role: "Lab Assistant — Numerical Methods",
+    place: "Practicum Assistant",
+    period: "Aug 2026 — Dec 2026",
+    description:
+      "Guided numerical computation algorithm implementations (error analysis, linear/non-linear equations, interpolation) using MATLAB/Octave.",
+  },
+  {
+    role: "Lab Assistant — Computer Organization",
+    place: "Practicum Assistant",
+    period: "Feb 2026 — Jul 2026",
+    description:
+      "Guided practicum sessions on computer architecture, binary number systems, and logic gate circuit simulations.",
+  },
+  {
+    role: "Systems & Network Engineer Intern",
+    place: "YM Computer Klaten",
+    period: "Oct 2023 — Mar 2024",
+    description:
+      "Handled computer network installation, configuration, and troubleshooting alongside client PC/laptop hardware maintenance.",
+  },
+];
+---
+
+<section id="experience" class="py-24 px-6">
+  <div class="max-w-3xl mx-auto">
+    <h2 class="text-text-muted text-sm tracking-widest uppercase mb-12">
+      <span class="text-accent">~</span>/experience
+    </h2>
+
+    <div class="space-y-8 border-l border-bg-secondary pl-6">
+      {experiences.map((exp) => (
+        <div class="relative">
+          <span
+            class="absolute -left-[29px] top-1.5 w-2.5 h-2.5 rounded-full
+              bg-accent"
+          ></span>
+          <div
+            class="flex flex-col sm:flex-row sm:items-center sm:justify-between
+              mb-1"
+          >
+            <h3 class="text-text font-semibold text-base">{exp.role}</h3>
+            <span class="text-text-muted text-xs">{exp.period}</span>
+          </div>
+          <p class="text-accent text-xs mb-2">{exp.place}</p>
+          <p class="text-text-muted text-sm leading-relaxed">
+            {exp.description}
+          </p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
